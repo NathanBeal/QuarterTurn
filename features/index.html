@@ -37,7 +37,7 @@
   .lede { color: var(--muted); margin: 0; }
 
   .tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 28px; }
-  @media (max-width: 680px) { .tiles { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 680px) { .tiles { grid-template-columns: 1fr 1fr; } .tile:last-child:nth-child(odd) { grid-column: 1 / -1; } }
   @media (max-width: 400px) { .tiles { grid-template-columns: 1fr; } }
   .tile { display: flex; flex-direction: column; padding: 18px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; }
   .tile svg { width: 28px; height: 28px; color: var(--gold); }
@@ -82,6 +82,12 @@
     <a class="more" href="#shelf">More</a>
   </div>
   <div class="tile">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></svg>
+    <h2>Taste, in words</h2>
+    <p>Quarter stars, a few sliders and a tasting wheel.</p>
+    <a class="more" href="#taste">More</a>
+  </div>
+  <div class="tile">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4v3M20 12h-3M12 20v-3M4 12h3"/><path d="M12 12l3-3"/></svg>
     <h2>Grind that follows the bean</h2>
     <p>A dial like your grinder's, set where it worked.</p>
@@ -100,10 +106,22 @@
     <a class="more" href="#shots">More</a>
   </div>
   <div class="tile">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M5 8h14"/><path d="M9.5 11h5"/><path d="M10.5 15h3v3h-3z"/></svg>
+    <h2>Your kit, drawn</h2>
+    <p>Your machine and grinder, in the colour yours came in.</p>
+    <a class="more" href="#kit">More</a>
+  </div>
+  <div class="tile">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><path d="M14 14h2v2M20 14v6h-6v-2M17 17h0"/></svg>
     <h2>Import a coffee</h2>
     <p>Paste the roaster's link or scan the bag's QR code.</p>
     <a class="more" href="#import">More</a>
+  </div>
+  <div class="tile">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="15" r="5.5"/><path d="M8.5 3.5L11 9.7M15.5 3.5L13 9.7"/><path d="M12 12.5v5M9.5 15h5"/></svg>
+    <h2>Medals</h2>
+    <p>For the habits of a coffee life, and a year in review.</p>
+    <a class="more" href="#medals">More</a>
   </div>
   <div class="tile">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a4 4 0 0 1-.5-8A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9z"/><path d="M10 14l2 2 3-4"/></svg>
@@ -117,11 +135,23 @@
   <h2>The bean shelf</h2>
   <p>Know what you have, and what is ready to brew.</p>
   <ul>
-    <li><strong>Rest, counted for you.</strong> Each bag shows the days since roast, and the days of rest it has left before it is at its best.</li>
-    <li><strong>Open, resting, frozen, finished.</strong> Bags move along the shelf as you use them, and a freezer shelf keeps the ones you've put away, including whether you split them into doses.</li>
+    <li><strong>Rest, counted for you.</strong> Each bag shows the days since roast, and the days of rest it has left before it is at its best. Open one and a bar shows where it stands between Rest, Best and Past, sized by its own roast.</li>
+    <li><strong>Open, resting, frozen, finished.</strong> Bags move along the shelf as you use them, and a freezer shelf keeps the ones you've put away, including whether you split them into doses. Days in the freezer don't count toward a bag's age.</li>
     <li><strong>Photos of the bag.</strong> Take or pick one, then trim and crop it to the label.</li>
-    <li><strong>Tasting notes.</strong> Rate each brew and pick flavours from a tasting wheel laid out like the SCA's.</li>
     <li><strong>Search everything.</strong> One search across every bag and every brew.</li>
+  </ul>
+  <a class="back" href="#top">Back to the top</a>
+</section>
+
+<section class="detail" id="taste" hidden>
+  <h2>Taste, in words</h2>
+  <p>Say how a cup was, as finely as you like.</p>
+  <ul>
+    <li><strong>Quarter stars.</strong> Slide along the stars and the rating lands on quarters: 4.25 for a cup better than four and not yet four and a half. A tap still sets a half or a whole.</li>
+    <li><strong>Sour to bitter.</strong> A balance slider under the stars, and the grind advice listens to it.</li>
+    <li><strong>Sliders, wheel or guide.</strong> Acidity, sweetness, body, clarity and finish on sliders, flavours from a tasting wheel laid out like the SCA's, or a guide that takes you through it a step at a time.</li>
+    <li><strong>Notes that count.</strong> Write "a touch sour" in a shot's notes and the advice takes it in.</li>
+    <li><strong>Experience.</strong> Every brew as it tasted, newest first, beside a bag's history and graphs.</li>
   </ul>
   <a class="back" href="#top">Back to the top</a>
 </section>
@@ -133,7 +163,8 @@
     <li><strong>Your grinder's own dial.</strong> 199 grinders are drawn with their real collar and steps, including stepped, stepless and lettered dials. See them all in the <a href="../gear/">Catalog</a>.</li>
     <li><strong>A collar you can feel.</strong> Flick it and it coasts and settles; detents click with haptics that scale with speed.</li>
     <li><strong>Where it worked before.</strong> Marks on the dial show every setting already brewed on that bean, and the app starts from the last good one.</li>
-    <li><strong>Per set of burrs.</strong> Swap burrs and each set keeps its own history.</li>
+    <li><strong>The grind for the profile.</strong> With a Gaggiuino, the shelf sees which profile the machine has loaded and says where to set the grinder for it.</li>
+    <li><strong>Per set of burrs.</strong> Swap burrs and each set keeps its own history. Used a second grinder? Pick it as you file the shot, and it is logged against that one.</li>
     <li><strong>The dial-in, drawn.</strong> A chart of where the collar has been across a bag's life, and how each brew was rated.</li>
   </ul>
   <a class="back" href="#top">Back to the top</a>
@@ -147,6 +178,7 @@
     <li><strong>Step by step.</strong> Prep first, then a running clock walks you through each pour, with the pour curve drawn.</li>
     <li><strong>Your scale, live.</strong> With a Bluetooth scale connected, the weight shows right in the recipe.</li>
     <li><strong>Your own recipes.</strong> Write them, copy one and tweak it, and keep them by method.</li>
+    <li><strong>Drinks, folded away.</strong> Espresso drinks, from a cortado to an Einsp&auml;nner, sit in one card until you open it.</li>
   </ul>
   <a class="back" href="#top">Back to the top</a>
 </section>
@@ -155,12 +187,25 @@
   <h2>Shots, graphed</h2>
   <p>For Gaggiuino and GaggiMate machines on your home Wi-Fi.</p>
   <ul>
-    <li><strong>Shots arrive on their own.</strong> Pull a shot and it lands in the app with pressure, flow and weight graphed.</li>
-    <li><strong>Read each phase.</strong> Preinfusion and extraction are labelled, with what ended each phase and what that says about the grind.</li>
-    <li><strong>Compare two shots.</strong> One above the other, to see what changed.</li>
+    <li><strong>Shots arrive on their own.</strong> Pull a shot and it lands in the app with pressure, flow and weight graphed. Pull down on a bag to check the machine, and say which bag a new shot was.</li>
+    <li><strong>Read each phase.</strong> Preinfusion and extraction are labelled, with what ended each phase and what that says about the grind. A phase the shot skipped is said too.</li>
     <li><strong>Consistency.</strong> A score for how alike a shot is to the ones you pulled the same way.</li>
     <li><strong>Profiles.</strong> Keep your Gaggiuino profiles, and the community's, in one library.</li>
+    <li><strong>Every shot, kept.</strong> Each machine's shot history is a row of its own in Settings.</li>
     <li><strong>Share a shot.</strong> Send its graph as a picture.</li>
+  </ul>
+  <a class="back" href="#top">Back to the top</a>
+</section>
+
+<section class="detail" id="kit" hidden>
+  <h2>Your kit, drawn</h2>
+  <p>The machine and grinder on your counter, each with a page of its own.</p>
+  <ul>
+    <li><strong>Espresso machines.</strong> Machines from Breville, Rancilio, La Marzocco, Decent and a dozen more makers are drawn in the colour yours came in, with the maker's own name for it.</li>
+    <li><strong>Grinders.</strong> Grinders from Zerno, Niche, Eureka, Baratza, Fellow, Comandante and more are drawn as they are made and set, in the colours they are sold in. Re-shimmed one? Mark the day on its page.</li>
+    <li><strong>Only what it can do.</strong> With a Gaggiuino or GaggiMate fitted, a machine's page has its traced shots, its profiles and its options. Without one, a Bluetooth scale shows the last shot it weighed there.</li>
+    <li><strong>Info.</strong> Everything known about a machine, folded away under its page.</li>
+    <li><strong>Put away, not gone.</strong> Archived gear keeps its history, under a row of its own in Settings.</li>
   </ul>
   <a class="back" href="#top">Back to the top</a>
 </section>
@@ -178,6 +223,18 @@
   <a class="back" href="#top">Back to the top</a>
 </section>
 
+<section class="detail" id="medals" hidden>
+  <h2>Medals</h2>
+  <p>For the habits of a coffee life.</p>
+  <ul>
+    <li><strong>Earned by brewing.</strong> Two brews within three minutes, a brew between 10pm and midnight, a kilo of coffee dosed, a brew every day for thirty days: each has a medal, and a count of how often.</li>
+    <li><strong>A few surprises.</strong> Secret medals for the stranger moments, and a full reveal for every five-star God Shot.</li>
+    <li><strong>The Passport.</strong> Every origin you've brewed, stamped, region by region.</li>
+    <li><strong>Your year in review.</strong> Brews, bags, roasters and countries, your coffee hour and your bag of the year.</li>
+  </ul>
+  <a class="back" href="#top">Back to the top</a>
+</section>
+
 <section class="detail" id="private" hidden>
   <h2>Private, and synced</h2>
   <p>Your library is yours.</p>
@@ -185,7 +242,7 @@
     <li><strong>No account, no tracking.</strong> The developer never sees your data. See the <a href="../privacy/">privacy policy</a>.</li>
     <li><strong>iCloud sync.</strong> Your iPhone and iPad stay in step through your own iCloud.</li>
     <li><strong>Back up anytime.</strong> Export the whole library to Files, and restore it from there.</li>
-    <li><strong>Make it yours.</strong> Eighteen <a href="../themes/">themes</a>, from national parks to nixie tubes.</li>
+    <li><strong>Make it yours.</strong> Six <a href="../themes/">schemes</a> that redraw the screen, from a split-flap departure board to nixie tubes, twelve parks and cities to add, or colours of your own.</li>
   </ul>
   <a class="back" href="#top">Back to the top</a>
 </section>
