@@ -43,5 +43,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Café lists: weekly update" -- cafes
           git push
-          # A push made with this token does not rebuild the site by itself.
-          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+          # The push normally rebuilds the site. Ask only if it did not: two
+          # builds of one commit collide, and one is reported as failed.
+          sleep 30
+          built=$(gh api "repos/$GITHUB_REPOSITORY/pages/builds/latest" --jq .commit)
+          [ "$built" = "$(git rev-parse HEAD)" ] || gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
