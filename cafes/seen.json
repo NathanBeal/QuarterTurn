@@ -1,4 +1,30 @@
 {
+ "https://cornercoffeestore.com/best-coffee-shops-in-the-world/#world": {
+  "cafes": [
+   [
+    "Formative",
+    "London",
+    "GB"
+   ],
+   [
+    "Koffee Mameya",
+    "Tokyo",
+    "JP"
+   ],
+   [
+    "Nomad Coffee Lab and Shop",
+    "Barcelona",
+    "ES"
+   ],
+   [
+    "Sey Coffee Roasters",
+    "Brooklyn",
+    "US"
+   ]
+  ],
+  "count": 10,
+  "date": "2026-05-31"
+ },
  "https://littlechicagoguide.com/best-coffee-shops-chicago/": {
   "date": "2026-06-17",
   "names": [
@@ -15,6 +41,42 @@
    "Big Shoulders Coffee",
    "Dollop Coffee"
   ]
+ },
+ "https://luxurycolumnist.com/best-coffee-shops-in-the-world/#world": {
+  "cafes": [
+   [
+    "Bugan Coffee Lab",
+    "Bergamo",
+    "IT"
+   ],
+   [
+    "Fuglen",
+    "Oslo",
+    "NO"
+   ],
+   [
+    "MAME",
+    "Zurich",
+    "CH"
+   ],
+   [
+    "Maru Coffee",
+    "Los Angeles",
+    "US"
+   ],
+   [
+    "Pilot Coffee Roasters",
+    "Toronto",
+    "CA"
+   ],
+   [
+    "Verve Coffee Roasters",
+    null,
+    "US"
+   ]
+  ],
+  "count": 41,
+  "date": "2026-08-30"
  },
  "https://olivemagazine.com/guides/best-london-coffee-shops": {
   "date": "2025-02-28",
@@ -115,6 +177,172 @@
    "Side Practice"
   ]
  },
+ "https://theworlds100bestcoffeeshops.com/#world": {
+  "cafes": [
+   [
+    "Brew Lab",
+    null,
+    "IE"
+   ],
+   [
+    "Bugan Coffee Lab",
+    null,
+    "IT"
+   ],
+   [
+    "Ca Passe Creme",
+    null,
+    "CH"
+   ],
+   [
+    "Ca Passe Creme",
+    null,
+    "CH"
+   ],
+   [
+    "Coffee Five",
+    null,
+    "BR"
+   ],
+   [
+    "Coffee Five",
+    null,
+    "BR"
+   ],
+   [
+    "Coffeewerk + Press",
+    null,
+    "IE"
+   ],
+   [
+    "Coffeewerk + Press",
+    null,
+    "IE"
+   ],
+   [
+    "Eco Mapu",
+    null,
+    "CL"
+   ],
+   [
+    "Fuglen Coffee Roasters",
+    null,
+    "NO"
+   ],
+   [
+    "Fuku",
+    null,
+    "NL"
+   ],
+   [
+    "Fuku",
+    null,
+    "NL"
+   ],
+   [
+    "Gota Coffee Experts",
+    null,
+    "AT"
+   ],
+   [
+    "Gota Coffee Experts",
+    null,
+    "AT"
+   ],
+   [
+    "Holaste! Specialty Coffee",
+    null,
+    "CL"
+   ],
+   [
+    "Holaste! Specialty Coffee",
+    null,
+    "CL"
+   ],
+   [
+    "La Manière",
+    null,
+    "ES"
+   ],
+   [
+    "Maru Coffee",
+    null,
+    "US"
+   ],
+   [
+    "Nomad Frutas Selectas",
+    null,
+    "ES"
+   ],
+   [
+    "Nomad Frutas Selectas",
+    null,
+    "ES"
+   ],
+   [
+    "Onyx Coffee LAB",
+    null,
+    "US"
+   ],
+   [
+    "Onyx Coffee LAB",
+    null,
+    "US"
+   ],
+   [
+    "Pilot Coffee Roasters",
+    null,
+    "CA"
+   ],
+   [
+    "Stow",
+    null,
+    "SI"
+   ],
+   [
+    "The Dude Specialty Coffee",
+    null,
+    "MK"
+   ],
+   [
+    "The Dude Specialty Coffee",
+    null,
+    "MK"
+   ],
+   [
+    "Three Monkeys Coffee",
+    null,
+    "PE"
+   ],
+   [
+    "Tim Wendelboe",
+    null,
+    "NO"
+   ],
+   [
+    "Tim Wendelboe",
+    null,
+    "NO"
+   ],
+   [
+    "Unfiltered coffee",
+    null,
+    "IE"
+   ],
+   [
+    "Unfiltered Coffee",
+    null,
+    "IE"
+   ],
+   [
+    "Verve Coffee Roasters",
+    null,
+    "US"
+   ]
+  ],
+  "count": 499,
+  "date": "2026-11-05"
+ },
  "https://theworlds100bestcoffeeshops.com/top-100-coffee-shops-europe/": {
   "date": "2026-06-01",
   "names": [
@@ -205,6 +433,117 @@
    "Golden Goat Coffee",
    "The Legacy Roasters"
   ]
+ },
+ "https://worthajourney.com/coffee-houses/#world": {
+  "cafes": [
+   [
+    "Brew Lab",
+    "Dublin",
+    "IE"
+   ],
+   [
+    "Bugan Coffee Lab",
+    "Bergamo",
+    "IT"
+   ],
+   [
+    "Coffee Five",
+    "Rio de Janeiro",
+    "BR"
+   ],
+   [
+    "Coffeewerk + Press",
+    "Galway",
+    "IE"
+   ],
+   [
+    "Eco Mapu",
+    "Villarrica",
+    "CL"
+   ],
+   [
+    "Formative Coffee",
+    "London",
+    "GB"
+   ],
+   [
+    "Friedhats Fuku Cafe",
+    "Amsterdam",
+    "NL"
+   ],
+   [
+    "Gota Coffee Experts",
+    "Vienna",
+    "AT"
+   ],
+   [
+    "Holaste! Specialty Coffee",
+    "Puerto Natales",
+    "CL"
+   ],
+   [
+    "Koffee Mameya",
+    "Tokyo",
+    "JP"
+   ],
+   [
+    "La Manière",
+    "Vigo",
+    "ES"
+   ],
+   [
+    "Mame",
+    "Zurich",
+    "CH"
+   ],
+   [
+    "Nomad Coffee",
+    "Barcelona",
+    "ES"
+   ],
+   [
+    "Onyx Coffee Lab",
+    "Bentonville",
+    "US"
+   ],
+   [
+    "SEY Coffee",
+    null,
+    "US"
+   ],
+   [
+    "Stow",
+    "Ljubljana",
+    "SI"
+   ],
+   [
+    "The Dude Specialty Coffee",
+    "Skopje",
+    "MK"
+   ],
+   [
+    "Three Monkeys Coffee",
+    "Cusco",
+    "PE"
+   ],
+   [
+    "Tim Wendelboe",
+    "Oslo",
+    "NO"
+   ],
+   [
+    "Unfiltered Coffee",
+    "Dublin",
+    "IE"
+   ],
+   [
+    "Ça Passe Crème",
+    "Lausanne",
+    "CH"
+   ]
+  ],
+  "count": 100,
+  "date": "2026-12-21"
  },
  "https://www.insidehook.com/food/best-coffee-shops-los-angeles": {
   "date": "2024-05-28",

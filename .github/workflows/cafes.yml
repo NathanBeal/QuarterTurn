@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       accept:
-        description: "City to let a big change through for (nyc, la, sf, chicago, portland, seattle, london, all)"
+        description: "City to let a big change through for (nyc, la, sf, chicago, portland, seattle, london, world, all)"
         required: false
         default: ""
 

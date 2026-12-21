@@ -1347,5 +1347,340 @@
    ],
    "updated": "2026-12-20"
   }
- ]
+ ],
+ "world": {
+  "id": "world",
+  "name": "Around the World",
+  "country": "",
+  "latitude": 40,
+  "longitude": -38,
+  "radius": 20100000,
+  "guides": [
+   {
+    "name": "World's 100 Best Coffee Shops",
+    "url": "https://theworlds100bestcoffeeshops.com/",
+    "date": "2026-11-05"
+   },
+   {
+    "name": "Worth a Journey",
+    "url": "https://worthajourney.com/coffee-houses/",
+    "date": "2026-12-21"
+   },
+   {
+    "name": "Luxury Columnist",
+    "url": "https://luxurycolumnist.com/best-coffee-shops-in-the-world/",
+    "date": "2026-08-30"
+   },
+   {
+    "name": "Corner Coffee Store",
+    "url": "https://cornercoffeestore.com/best-coffee-shops-in-the-world/",
+    "date": "2026-05-31"
+   }
+  ],
+  "cafes": [
+   {
+    "name": "Bugan Coffee Lab",
+    "match": "bugan lab",
+    "guides": [
+     0,
+     1,
+     2
+    ],
+    "region": "IT",
+    "town": "Bergamo",
+    "latitude": 45.6983,
+    "longitude": 9.6773
+   },
+   {
+    "name": "Nomad Coffee",
+    "match": "nomad",
+    "guides": [
+     0,
+     1,
+     3
+    ],
+    "region": "ES",
+    "town": "Barcelona",
+    "latitude": 41.3874,
+    "longitude": 2.1686
+   },
+   {
+    "name": "Brew Lab",
+    "match": "brew lab",
+    "guides": [
+     0,
+     1
+    ],
+    "region": "IE",
+    "town": "Dublin",
+    "latitude": 53.3498,
+    "longitude": -6.2603
+   },
+   {
+    "name": "Ça Passe Crème",
+    "match": "ca passe creme",
+    "guides": [
+     0,
+     1
+    ],
+    "region": "CH",
+    "town": "Lausanne",
+    "latitude": 46.5197,
+    "longitude": 6.6323
+   },
+   {
+    "name": "Coffeewerk + Press",
+    "match": "coffeewerk press",
+    "guides": [
+     0,
+     1
+    ],
+    "region": "IE",
+    "town": "Galway",
+    "latitude": 53.2707,
+    "longitude": -9.0568
+   },
+   {
+    "name": "The Dude Specialty Coffee",
+    "match": "dude",
+    "guides": [
+     0,
+     1
+    ],
+    "region": "MK",
+    "town": "Skopje",
+    "latitude": 41.9981,
+    "longitude": 21.4254
+   },
+   {
+    "name": "Eco Mapu",
+    "match": "eco mapu",
+    "guides": [
+     0,
+     1
+    ],
+    "region": "CL",
+    "town": "Villarrica",
+    "latitude": -39.2857,
+    "longitude": -72.2279
+   },
+   {
+    "name": "Coffee Five",
+    "match": "five",
+    "guides": [
+     0,
+     1
+    ],
+    "region": "BR",
+    "town": "Rio de Janeiro",
+    "latitude": -22.9511,
+    "longitude": -43.19
+   },
+   {
+    "name": "Friedhats Fuku Cafe",
+    "match": "friedhats fuku",
+    "guides": [
+     0,
+     1
+    ],
+    "region": "NL",
+    "town": "Amsterdam",
+    "latitude": 52.3676,
+    "longitude": 4.9041
+   },
+   {
+    "name": "Gota Coffee Experts",
+    "match": "gota experts",
+    "guides": [
+     0,
+     1
+    ],
+    "region": "AT",
+    "town": "Vienna",
+    "latitude": 48.2082,
+    "longitude": 16.3738
+   },
+   {
+    "name": "Holaste! Specialty Coffee",
+    "match": "holaste",
+    "guides": [
+     0,
+     1
+    ],
+    "region": "CL",
+    "town": "Puerto Natales",
+    "latitude": -51.7295,
+    "longitude": -72.506
+   },
+   {
+    "name": "La Manière",
+    "match": "la maniere",
+    "guides": [
+     0,
+     1
+    ],
+    "region": "ES",
+    "town": "Vigo",
+    "latitude": 42.2406,
+    "longitude": -8.7207
+   },
+   {
+    "name": "Onyx Coffee Lab",
+    "match": "onyx lab",
+    "guides": [
+     0,
+     1
+    ],
+    "region": "US",
+    "town": "Bentonville",
+    "latitude": 36.3729,
+    "longitude": -94.2088
+   },
+   {
+    "name": "Stow",
+    "match": "stow",
+    "guides": [
+     0,
+     1
+    ],
+    "region": "SI",
+    "town": "Ljubljana",
+    "latitude": 46.0569,
+    "longitude": 14.5058
+   },
+   {
+    "name": "Three Monkeys Coffee",
+    "match": "three monkeys",
+    "guides": [
+     0,
+     1
+    ],
+    "region": "PE",
+    "town": "Cusco",
+    "latitude": -13.532,
+    "longitude": -71.9675
+   },
+   {
+    "name": "Tim Wendelboe",
+    "match": "tim wendelboe",
+    "guides": [
+     0,
+     1
+    ],
+    "region": "NO",
+    "town": "Oslo",
+    "latitude": 59.9139,
+    "longitude": 10.7522
+   },
+   {
+    "name": "Unfiltered Coffee",
+    "match": "unfiltered",
+    "guides": [
+     0,
+     1
+    ],
+    "region": "IE",
+    "town": "Dublin",
+    "latitude": 53.3498,
+    "longitude": -6.2603
+   },
+   {
+    "name": "Mame",
+    "match": "mame",
+    "guides": [
+     1,
+     2
+    ],
+    "region": "CH",
+    "town": "Zurich",
+    "latitude": 47.3769,
+    "longitude": 8.5417
+   },
+   {
+    "name": "Fuglen Coffee Roasters",
+    "match": "fuglen",
+    "guides": [
+     0,
+     2
+    ],
+    "region": "NO",
+    "town": "Oslo",
+    "latitude": 59.9139,
+    "longitude": 10.7522
+   },
+   {
+    "name": "Maru Coffee",
+    "match": "maru",
+    "guides": [
+     0,
+     2
+    ],
+    "region": "US",
+    "town": "Los Angeles",
+    "latitude": 34.0522,
+    "longitude": -118.2937
+   },
+   {
+    "name": "Pilot Coffee Roasters",
+    "match": "pilot",
+    "guides": [
+     0,
+     2
+    ],
+    "region": "CA",
+    "town": "Toronto",
+    "latitude": 43.6532,
+    "longitude": -79.3832
+   },
+   {
+    "name": "Verve Coffee Roasters",
+    "match": "verve",
+    "guides": [
+     0,
+     2
+    ],
+    "region": "US",
+    "town": "Santa Cruz",
+    "latitude": 36.9741,
+    "longitude": -122.0308
+   },
+   {
+    "name": "Formative Coffee",
+    "match": "formative",
+    "guides": [
+     1,
+     3
+    ],
+    "region": "GB",
+    "town": "London",
+    "latitude": 51.5074,
+    "longitude": -0.1278
+   },
+   {
+    "name": "Koffee Mameya",
+    "match": "koffee mameya",
+    "guides": [
+     1,
+     3
+    ],
+    "region": "JP",
+    "town": "Tokyo",
+    "latitude": 35.6762,
+    "longitude": 139.7203
+   },
+   {
+    "name": "SEY Coffee",
+    "match": "sey",
+    "guides": [
+     1,
+     3
+    ],
+    "region": "US",
+    "town": "Brooklyn",
+    "latitude": 40.6782,
+    "longitude": -73.9442
+   }
+  ],
+  "updated": "2026-12-21"
+ }
 }

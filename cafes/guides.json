@@ -20,6 +20,56 @@
     },
     "confirmed": { "arcane estate": "nyc" }
   },
+  "worldwide": {
+    "id": "world", "name": "Around the World", "country": "",
+    "latitude": 40, "longitude": -38, "radius": 20100000,
+    "aliases": {
+      "fuku": "friedhats fuku",
+      "nomad frutas selectas": "nomad",
+      "nomad lab": "nomad"
+    },
+    "guides": [
+      { "name": "World's 100 Best Coffee Shops", "url": "https://theworlds100bestcoffeeshops.com/",
+        "pages": [
+          "https://theworlds100bestcoffeeshops.com/top-100-coffee-shops/",
+          "https://theworlds100bestcoffeeshops.com/top-100-coffee-shops-asia/",
+          "https://theworlds100bestcoffeeshops.com/top-100-coffee-shops-europe/",
+          "https://theworlds100bestcoffeeshops.com/top-100-coffee-shops-north/",
+          "https://theworlds100bestcoffeeshops.com/top-100-coffee-shops-south/"
+        ] },
+      { "name": "Worth a Journey", "url": "https://worthajourney.com/coffee-houses/", "date": "2026-12-21" },
+      { "name": "Luxury Columnist", "url": "https://luxurycolumnist.com/best-coffee-shops-in-the-world/" },
+      { "name": "Corner Coffee Store", "url": "https://cornercoffeestore.com/best-coffee-shops-in-the-world/" }
+    ],
+    "homes": { "US|verve": "Santa Cruz" },
+    "towns": {
+      "AT|Vienna": [48.2082, 16.3738],
+      "BR|Rio de Janeiro": [-22.9511, -43.1900],
+      "CA|Toronto": [43.6532, -79.3832],
+      "CH|Lausanne": [46.5197, 6.6323],
+      "CH|Zurich": [47.3769, 8.5417],
+      "CL|Puerto Natales": [-51.7295, -72.5060],
+      "CL|Villarrica": [-39.2857, -72.2279],
+      "CO|Medellín": [6.2442, -75.5812],
+      "ES|Barcelona": [41.3874, 2.1686],
+      "ES|Vigo": [42.2406, -8.7207],
+      "GB|London": [51.5074, -0.1278],
+      "IE|Dublin": [53.3498, -6.2603],
+      "IE|Galway": [53.2707, -9.0568],
+      "IT|Bergamo": [45.6983, 9.6773],
+      "JP|Tokyo": [35.6762, 139.7203],
+      "MK|Skopje": [41.9981, 21.4254],
+      "NL|Amsterdam": [52.3676, 4.9041],
+      "NO|Oslo": [59.9139, 10.7522],
+      "PE|Cusco": [-13.5320, -71.9675],
+      "SI|Ljubljana": [46.0569, 14.5058],
+      "US|Brooklyn": [40.6782, -73.9442],
+      "US|Bentonville": [36.3729, -94.2088],
+      "US|Los Angeles": [34.0522, -118.2937],
+      "US|New York": [40.7128, -73.9500],
+      "US|Santa Cruz": [36.9741, -122.0308]
+    }
+  },
   "cities": [
     {
       "id": "nyc", "name": "New York", "country": "USA",
