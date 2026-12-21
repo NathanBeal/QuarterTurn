@@ -1,0 +1,99 @@
+{
+  "aliases": {
+    "menottis stop": "menottis",
+    "push pull on union": "push pull",
+    "push x pull": "push pull",
+    "hooked venice": "hooked",
+    "dark matter star lounge": "dark matter",
+    "never lab": "never",
+    "day made kaffe": "day made",
+    "afro joes tea": "afro joes",
+    "afro joes things": "afro joes",
+    "bridgeport coffeehouse": "bridgeport",
+    "plein air eatery": "plein air"
+  },
+  "world": {
+    "name": "World's 100 Best Coffee Shops",
+    "pages": {
+      "USA": "https://theworlds100bestcoffeeshops.com/top-100-coffee-shops-north/",
+      "United Kingdom": "https://theworlds100bestcoffeeshops.com/top-100-coffee-shops-europe/"
+    },
+    "confirmed": { "arcane estate": "nyc" }
+  },
+  "cities": [
+    {
+      "id": "nyc", "name": "New York", "country": "USA",
+      "latitude": 40.7128, "longitude": -73.95, "radius": 40000,
+      "guides": [
+        { "name": "Time Out", "url": "https://www.timeout.com/newyork/restaurants/best-coffee-shops-in-new-york" },
+        { "name": "The Infatuation", "url": "https://www.theinfatuation.com/new-york/guides/best-coffee-nyc" },
+        { "name": "Roadbook", "url": "https://roadbook.com/new-york/city-guide/best-coffee-shops-cafes/" },
+        { "name": "Lonely Planet", "url": "https://www.lonelyplanet.com/articles/best-coffee-nyc" },
+        { "name": "InsideHook", "url": "https://www.insidehook.com/food/best-nyc-coffee-shops" }
+      ]
+    },
+    {
+      "id": "la", "name": "Los Angeles", "country": "USA",
+      "latitude": 34.0522, "longitude": -118.2937, "radius": 60000,
+      "guides": [
+        { "name": "Time Out", "url": "https://www.timeout.com/los-angeles/restaurants/the-best-coffee-shops-in-los-angeles" },
+        { "name": "The Infatuation", "url": "https://www.theinfatuation.com/los-angeles/guides/best-coffee-in-la" },
+        { "name": "Roadbook", "url": "https://roadbook.com/los-angeles/city-guide/best-coffee-shops-los-angeles/" },
+        { "name": "The Daily Meal", "url": "https://www.thedailymeal.com/2173912/best-coffee-shops-los-angeles-2026/" },
+        { "name": "InsideHook", "url": "https://www.insidehook.com/food/best-coffee-shops-los-angeles" }
+      ]
+    },
+    {
+      "id": "sf", "name": "San Francisco", "country": "USA",
+      "latitude": 37.7749, "longitude": -122.4394, "radius": 25000,
+      "guides": [
+        { "name": "Time Out", "url": "https://www.timeout.com/san-francisco/restaurants/best-coffee-in-san-francisco" },
+        { "name": "The Infatuation", "url": "https://www.theinfatuation.com/san-francisco/guides/best-coffee-shops-san-francisco" },
+        { "name": "Wheatless Wanderlust", "url": "https://wheatlesswanderlust.com/best-specialty-coffee-san-francisco/" },
+        { "name": "InsideHook", "url": "https://www.insidehook.com/food/guide-very-best-coffee-san-francisco" }
+      ]
+    },
+    {
+      "id": "chicago", "name": "Chicago", "country": "USA",
+      "latitude": 41.8881, "longitude": -87.6598, "radius": 40000,
+      "guides": [
+        { "name": "Time Out", "url": "https://www.timeout.com/chicago/restaurants/best-coffee-shops-in-chicago" },
+        { "name": "The Infatuation", "url": "https://www.theinfatuation.com/chicago/guides/the-best-chicago-coffee-shops-to-get-work-done" },
+        { "name": "Sprudge", "url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-chicago-438548.html", "date": "2026-01-01" },
+        { "name": "Little Chicago Guide", "url": "https://littlechicagoguide.com/best-coffee-shops-chicago/" }
+      ]
+    },
+    {
+      "id": "portland", "name": "Portland", "country": "USA",
+      "latitude": 45.5231, "longitude": -122.6550, "radius": 25000,
+      "guides": [
+        { "name": "Portland Monthly", "url": "https://www.pdxmonthly.com/eat-and-drink/best-coffee-shops-cafes-portland", "dated": "datePublished" },
+        { "name": "The Infatuation", "url": "https://www.theinfatuation.com/portland/guides/best-coffee-shops-portland" },
+        { "name": "Travel Portland", "url": "https://www.travelportland.com/food-drink/coffee/" },
+        { "name": "Wheatless Wanderlust", "url": "https://wheatlesswanderlust.com/best-coffee-shops-in-portland/" },
+        { "name": "City Cast Portland", "url": "https://portland.citycast.fm/food-drink/the-best-portland-coffee-shops" }
+      ]
+    },
+    {
+      "id": "seattle", "name": "Seattle", "country": "USA",
+      "latitude": 47.6190, "longitude": -122.3321, "radius": 25000,
+      "guides": [
+        { "name": "Seattle Met", "url": "https://www.seattlemet.com/eat-and-drink/best-coffee-shops-in-seattle-washington", "dated": "datePublished" },
+        { "name": "The Infatuation", "url": "https://www.theinfatuation.com/seattle/guides/best-coffee-shops-seattle" },
+        { "name": "Newsweek Readers' Choice", "url": "https://www.newsweek.com/readerschoice/best-seattle-coffee-shop-2026", "dated": "article:published_time" },
+        { "name": "Wheatless Wanderlust", "url": "https://wheatlesswanderlust.com/best-coffee-shops-in-seattle/" }
+      ]
+    },
+    {
+      "id": "london", "name": "London", "country": "United Kingdom",
+      "latitude": 51.5120, "longitude": -0.1100, "radius": 40000,
+      "guides": [
+        { "name": "Time Out", "url": "https://www.timeout.com/london/restaurants/londons-best-coffee-shops" },
+        { "name": "The Infatuation", "url": "https://www.theinfatuation.com/london/guides/best-coffee-shops-london" },
+        { "name": "Roadbook", "url": "https://roadbook.com/london/city-guide/best-coffee-shops-london" },
+        { "name": "Tasting Table", "url": "https://www.tastingtable.com/1924837/best-cafes-london-local/" },
+        { "name": "Olive", "url": "https://olivemagazine.com/guides/best-london-coffee-shops" }
+      ]
+    }
+  ]
+}

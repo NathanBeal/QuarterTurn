@@ -1,0 +1,1351 @@
+{
+ "version": 1,
+ "checked": "2026-12-20",
+ "cities": [
+  {
+   "id": "nyc",
+   "name": "New York",
+   "country": "USA",
+   "latitude": 40.7128,
+   "longitude": -73.95,
+   "radius": 40000,
+   "guides": [
+    {
+     "name": "Time Out",
+     "url": "https://www.timeout.com/newyork/restaurants/best-coffee-shops-in-new-york",
+     "date": "2026-10-08"
+    },
+    {
+     "name": "The Infatuation",
+     "url": "https://www.theinfatuation.com/new-york/guides/best-coffee-nyc",
+     "date": "2026-06-12"
+    },
+    {
+     "name": "Roadbook",
+     "url": "https://roadbook.com/new-york/city-guide/best-coffee-shops-cafes/",
+     "date": "2026-11-03"
+    },
+    {
+     "name": "Lonely Planet",
+     "url": "https://www.lonelyplanet.com/articles/best-coffee-nyc",
+     "date": "2026-02-25"
+    },
+    {
+     "name": "InsideHook",
+     "url": "https://www.insidehook.com/food/best-nyc-coffee-shops",
+     "date": "2024-04-02"
+    },
+    {
+     "name": "World's 100 Best Coffee Shops",
+     "url": "https://theworlds100bestcoffeeshops.com/top-100-coffee-shops-north/",
+     "date": "2026-04-12"
+    }
+   ],
+   "cafes": [
+    {
+     "name": "La Cabra",
+     "match": "la cabra",
+     "guides": [
+      0,
+      1,
+      2,
+      4
+     ]
+    },
+    {
+     "name": "Sey Coffee",
+     "match": "sey",
+     "guides": [
+      0,
+      1,
+      2,
+      4
+     ]
+    },
+    {
+     "name": "Hi-Collar",
+     "match": "hi collar",
+     "guides": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Devoción",
+     "match": "devocion",
+     "guides": [
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Abraço",
+     "match": "abraco",
+     "guides": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Coffee Project New York",
+     "match": "project new york",
+     "guides": [
+      2,
+      4,
+      5
+     ]
+    },
+    {
+     "name": "Fasan Coffee",
+     "match": "fasan",
+     "guides": [
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Café Integral",
+     "match": "integral",
+     "guides": [
+      2,
+      3
+     ]
+    },
+    {
+     "name": "WatchHouse",
+     "match": "watchhouse",
+     "guides": [
+      0,
+      3
+     ]
+    },
+    {
+     "name": "% Arabica",
+     "match": "arabica",
+     "guides": [
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Interlude Cafe",
+     "match": "interlude",
+     "guides": [
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Caffe Paradiso",
+     "match": "paradiso",
+     "guides": [
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Dayglow",
+     "match": "dayglow",
+     "guides": [
+      2,
+      4
+     ]
+    },
+    {
+     "name": "Qahwah House",
+     "match": "qahwah",
+     "guides": [
+      1,
+      4
+     ]
+    },
+    {
+     "name": "787 Coffee Co.",
+     "match": "787",
+     "guides": [
+      4,
+      5
+     ]
+    }
+   ],
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "la",
+   "name": "Los Angeles",
+   "country": "USA",
+   "latitude": 34.0522,
+   "longitude": -118.2937,
+   "radius": 60000,
+   "guides": [
+    {
+     "name": "Time Out",
+     "url": "https://www.timeout.com/los-angeles/restaurants/the-best-coffee-shops-in-los-angeles",
+     "date": "2025-01-18"
+    },
+    {
+     "name": "The Infatuation",
+     "url": "https://www.theinfatuation.com/los-angeles/guides/best-coffee-in-la",
+     "date": "2026-07-02"
+    },
+    {
+     "name": "Roadbook",
+     "url": "https://roadbook.com/los-angeles/city-guide/best-coffee-shops-los-angeles/",
+     "date": "2026-11-02"
+    },
+    {
+     "name": "The Daily Meal",
+     "url": "https://www.thedailymeal.com/2173912/best-coffee-shops-los-angeles-2026/",
+     "date": "2026-05-21"
+    },
+    {
+     "name": "InsideHook",
+     "url": "https://www.insidehook.com/food/best-coffee-shops-los-angeles",
+     "date": "2024-05-28"
+    },
+    {
+     "name": "World's 100 Best Coffee Shops",
+     "url": "https://theworlds100bestcoffeeshops.com/top-100-coffee-shops-north/",
+     "date": "2026-04-12"
+    }
+   ],
+   "cafes": [
+    {
+     "name": "Maru Coffee",
+     "match": "maru",
+     "guides": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "name": "Be Bright Coffee",
+     "match": "be bright",
+     "guides": [
+      0,
+      1,
+      2,
+      3,
+      5
+     ]
+    },
+    {
+     "name": "Endorffeine",
+     "match": "endorffeine",
+     "guides": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": "Verve Coffee Roasters",
+     "match": "verve",
+     "guides": [
+      0,
+      1,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "name": "Mandarin Coffee Stand",
+     "match": "mandarin",
+     "guides": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Kumquat",
+     "match": "kumquat",
+     "guides": [
+      0,
+      1,
+      2,
+      4
+     ]
+    },
+    {
+     "name": "Dayglow Coffee",
+     "match": "dayglow",
+     "guides": [
+      0,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": "Cognoscenti Coffee",
+     "match": "cognoscenti",
+     "guides": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Stereoscope Coffee",
+     "match": "stereoscope",
+     "guides": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Hooked Venice",
+     "match": "hooked",
+     "guides": [
+      0,
+      1,
+      4
+     ]
+    },
+    {
+     "name": "Yala",
+     "match": "yala",
+     "guides": [
+      1,
+      2
+     ]
+    },
+    {
+     "name": "NAM",
+     "match": "nam",
+     "guides": [
+      0,
+      2
+     ]
+    },
+    {
+     "name": "Ondo",
+     "match": "ondo",
+     "guides": [
+      0,
+      2
+     ]
+    },
+    {
+     "name": "Document Coffee Bar",
+     "match": "document",
+     "guides": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Menotti's Coffee Stop",
+     "match": "menottis",
+     "guides": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Go Get Em Tiger",
+     "match": "go get em tiger",
+     "guides": [
+      0,
+      4
+     ]
+    }
+   ],
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "sf",
+   "name": "San Francisco",
+   "country": "USA",
+   "latitude": 37.7749,
+   "longitude": -122.4394,
+   "radius": 25000,
+   "guides": [
+    {
+     "name": "Time Out",
+     "url": "https://www.timeout.com/san-francisco/restaurants/best-coffee-in-san-francisco",
+     "date": "2024-07-31"
+    },
+    {
+     "name": "The Infatuation",
+     "url": "https://www.theinfatuation.com/san-francisco/guides/best-coffee-shops-san-francisco",
+     "date": "2026-09-09"
+    },
+    {
+     "name": "Wheatless Wanderlust",
+     "url": "https://wheatlesswanderlust.com/best-specialty-coffee-san-francisco/",
+     "date": "2026-07-10"
+    },
+    {
+     "name": "InsideHook",
+     "url": "https://www.insidehook.com/food/guide-very-best-coffee-san-francisco",
+     "date": "2024-04-09"
+    }
+   ],
+   "cafes": [
+    {
+     "name": "The Coffee Movement",
+     "match": "movement",
+     "guides": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Andytown Coffee Roasters",
+     "match": "andytown",
+     "guides": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Saint Frank Coffee",
+     "match": "saint frank",
+     "guides": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Golden Goat Coffee",
+     "match": "golden goat",
+     "guides": [
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Hi NRG",
+     "match": "hi nrg",
+     "guides": [
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Caffe Trieste",
+     "match": "trieste",
+     "guides": [
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Flywheel Coffee Roasters",
+     "match": "flywheel",
+     "guides": [
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Four Barrel Coffee",
+     "match": "four barrel",
+     "guides": [
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Sightglass Coffee",
+     "match": "sightglass",
+     "guides": [
+      0,
+      3
+     ]
+    }
+   ],
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "chicago",
+   "name": "Chicago",
+   "country": "USA",
+   "latitude": 41.8881,
+   "longitude": -87.6598,
+   "radius": 40000,
+   "guides": [
+    {
+     "name": "Time Out",
+     "url": "https://www.timeout.com/chicago/restaurants/best-coffee-shops-in-chicago",
+     "date": "2024-08-20"
+    },
+    {
+     "name": "The Infatuation",
+     "url": "https://www.theinfatuation.com/chicago/guides/the-best-chicago-coffee-shops-to-get-work-done",
+     "date": "2026-10-08"
+    },
+    {
+     "name": "Sprudge",
+     "url": "https://sprudge.com/the-sprudge-guide-to-coffee-in-chicago-438548.html",
+     "date": "2026-01-01"
+    },
+    {
+     "name": "Little Chicago Guide",
+     "url": "https://littlechicagoguide.com/best-coffee-shops-chicago/",
+     "date": "2026-06-17"
+    },
+    {
+     "name": "World's 100 Best Coffee Shops",
+     "url": "https://theworlds100bestcoffeeshops.com/top-100-coffee-shops-north/",
+     "date": "2026-04-12"
+    }
+   ],
+   "cafes": [
+    {
+     "name": "Afro Joe’s",
+     "match": "afro joes",
+     "guides": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Milli by Metric",
+     "match": "milli by metric",
+     "guides": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Gaslight Coffee Roasters",
+     "match": "gaslight",
+     "guides": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Intelligentsia Coffee",
+     "match": "intelligentsia",
+     "guides": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Sawada Coffee",
+     "match": "sawada",
+     "guides": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "The Wormhole Coffee",
+     "match": "wormhole",
+     "guides": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Dayglow",
+     "match": "dayglow",
+     "guides": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Side Practice Coffee",
+     "match": "side practice",
+     "guides": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Bridgeport Coffeehouse",
+     "match": "bridgeport",
+     "guides": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Build Coffee",
+     "match": "build",
+     "guides": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Heritage Bikes & Coffee",
+     "match": "heritage bikes",
+     "guides": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Hexe Coffee Co",
+     "match": "hexe",
+     "guides": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Cafe Jumping Bean",
+     "match": "jumping bean",
+     "guides": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Plein Air Cafe & Eatery",
+     "match": "plein air",
+     "guides": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Rivers & Roads Cafe",
+     "match": "rivers roads",
+     "guides": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Standing Passengers",
+     "match": "standing passengers",
+     "guides": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Big Shoulders Coffee",
+     "match": "big shoulders",
+     "guides": [
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Dark Matter Coffee",
+     "match": "dark matter",
+     "guides": [
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Dollop Coffee",
+     "match": "dollop",
+     "guides": [
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Metric",
+     "match": "metric",
+     "guides": [
+      0,
+      4
+     ]
+    },
+    {
+     "name": "Four Letter Word",
+     "match": "four letter word",
+     "guides": [
+      0,
+      2
+     ]
+    },
+    {
+     "name": "Prequel Cafe",
+     "match": "prequel",
+     "guides": [
+      0,
+      2
+     ]
+    }
+   ],
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "portland",
+   "name": "Portland",
+   "country": "USA",
+   "latitude": 45.5231,
+   "longitude": -122.655,
+   "radius": 25000,
+   "guides": [
+    {
+     "name": "Portland Monthly",
+     "url": "https://www.pdxmonthly.com/eat-and-drink/best-coffee-shops-cafes-portland",
+     "date": "2026-04-22"
+    },
+    {
+     "name": "The Infatuation",
+     "url": "https://www.theinfatuation.com/portland/guides/best-coffee-shops-portland",
+     "date": "2026-10-16"
+    },
+    {
+     "name": "Travel Portland",
+     "url": "https://www.travelportland.com/food-drink/coffee/",
+     "date": "2026-09-08"
+    },
+    {
+     "name": "Wheatless Wanderlust",
+     "url": "https://wheatlesswanderlust.com/best-coffee-shops-in-portland/",
+     "date": "2026-09-17"
+    },
+    {
+     "name": "City Cast Portland",
+     "url": "https://portland.citycast.fm/food-drink/the-best-portland-coffee-shops",
+     "date": "2025-01-28"
+    },
+    {
+     "name": "World's 100 Best Coffee Shops",
+     "url": "https://theworlds100bestcoffeeshops.com/top-100-coffee-shops-north/",
+     "date": "2026-04-12"
+    }
+   ],
+   "cafes": [
+    {
+     "name": "Portland Cà Phê",
+     "match": "portland ca phe",
+     "guides": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Push X Pull Coffee",
+     "match": "push pull",
+     "guides": [
+      0,
+      1,
+      3,
+      4
+     ]
+    },
+    {
+     "name": "Guilder",
+     "match": "guilder",
+     "guides": [
+      0,
+      1,
+      4,
+      5
+     ]
+    },
+    {
+     "name": "Heart Coffee",
+     "match": "heart",
+     "guides": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Less And More Coffee",
+     "match": "less more",
+     "guides": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Never Coffee",
+     "match": "never",
+     "guides": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Futura Coffee Roasters",
+     "match": "futura",
+     "guides": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Sterling Coffee",
+     "match": "sterling",
+     "guides": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Prince Coffee",
+     "match": "prince",
+     "guides": [
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Deadstock Coffee",
+     "match": "deadstock",
+     "guides": [
+      1,
+      2,
+      4
+     ]
+    },
+    {
+     "name": "Proud Mary",
+     "match": "proud mary",
+     "guides": [
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": "Carnelian Coffee",
+     "match": "carnelian",
+     "guides": [
+      0,
+      2,
+      4
+     ]
+    },
+    {
+     "name": "Nossa Familia",
+     "match": "nossa familia",
+     "guides": [
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Abba Coffee Roasters",
+     "match": "abba",
+     "guides": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Albina Press",
+     "match": "albina press",
+     "guides": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Courier Coffee",
+     "match": "courier",
+     "guides": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "The Fresh Pot",
+     "match": "fresh pot",
+     "guides": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Good Coffee",
+     "match": "good",
+     "guides": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Kalesa Coffee",
+     "match": "kalesa",
+     "guides": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Soro Soro",
+     "match": "soro soro",
+     "guides": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Spella Caffè",
+     "match": "spella",
+     "guides": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Tōv Coffee",
+     "match": "tov",
+     "guides": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Case Study Coffee",
+     "match": "case study",
+     "guides": [
+      0,
+      2
+     ]
+    },
+    {
+     "name": "Roseline",
+     "match": "roseline",
+     "guides": [
+      0,
+      2
+     ]
+    },
+    {
+     "name": "Exquisite Creatures",
+     "match": "exquisite creatures",
+     "guides": [
+      1,
+      4
+     ]
+    }
+   ],
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "seattle",
+   "name": "Seattle",
+   "country": "USA",
+   "latitude": 47.619,
+   "longitude": -122.3321,
+   "radius": 25000,
+   "guides": [
+    {
+     "name": "Seattle Met",
+     "url": "https://www.seattlemet.com/eat-and-drink/best-coffee-shops-in-seattle-washington",
+     "date": "2026-02-17"
+    },
+    {
+     "name": "The Infatuation",
+     "url": "https://www.theinfatuation.com/seattle/guides/best-coffee-shops-seattle",
+     "date": "2026-11-07"
+    },
+    {
+     "name": "Newsweek Readers' Choice",
+     "url": "https://www.newsweek.com/readerschoice/best-seattle-coffee-shop-2026",
+     "date": "2026-07-15"
+    },
+    {
+     "name": "Wheatless Wanderlust",
+     "url": "https://wheatlesswanderlust.com/best-coffee-shops-in-seattle/",
+     "date": "2026-09-14"
+    }
+   ],
+   "cafes": [
+    {
+     "name": "Day Made Kaffe Bar",
+     "match": "day made",
+     "guides": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Anchorhead Coffee",
+     "match": "anchorhead",
+     "guides": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Boon Boona Coffee",
+     "match": "boon boona",
+     "guides": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Ghost Note Coffee",
+     "match": "ghost note",
+     "guides": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Monorail Espresso",
+     "match": "monorail",
+     "guides": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Analog Coffee",
+     "match": "analog",
+     "guides": [
+      0,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Hood Famous Cafe & Bar",
+     "match": "hood famous",
+     "guides": [
+      1,
+      3
+     ]
+    },
+    {
+     "name": "URL Coffee",
+     "match": "url",
+     "guides": [
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Fremont Coffee Company",
+     "match": "fremont",
+     "guides": [
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Cardoon",
+     "match": "cardoon",
+     "guides": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Moonshot Coffee",
+     "match": "moonshot",
+     "guides": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Phê",
+     "match": "phe",
+     "guides": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Phin",
+     "match": "phin",
+     "guides": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Caffè Vita",
+     "match": "vita",
+     "guides": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Espresso Vivace",
+     "match": "vivace",
+     "guides": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Milstead & Co",
+     "match": "milstead",
+     "guides": [
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Slow Day Coffee",
+     "match": "slow day",
+     "guides": [
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Cafe Allegro",
+     "match": "allegro",
+     "guides": [
+      0,
+      2
+     ]
+    },
+    {
+     "name": "Coffeeholic House",
+     "match": "coffeeholic",
+     "guides": [
+      0,
+      2
+     ]
+    }
+   ],
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "london",
+   "name": "London",
+   "country": "United Kingdom",
+   "latitude": 51.512,
+   "longitude": -0.11,
+   "radius": 40000,
+   "guides": [
+    {
+     "name": "Time Out",
+     "url": "https://www.timeout.com/london/restaurants/londons-best-coffee-shops",
+     "date": "2026-12-14"
+    },
+    {
+     "name": "The Infatuation",
+     "url": "https://www.theinfatuation.com/london/guides/best-coffee-shops-london",
+     "date": "2026-08-18"
+    },
+    {
+     "name": "Roadbook",
+     "url": "https://roadbook.com/london/city-guide/best-coffee-shops-london",
+     "date": "2026-07-16"
+    },
+    {
+     "name": "Tasting Table",
+     "url": "https://www.tastingtable.com/1924837/best-cafes-london-local/",
+     "date": "2026-08-03"
+    },
+    {
+     "name": "Olive",
+     "url": "https://olivemagazine.com/guides/best-london-coffee-shops",
+     "date": "2025-02-28"
+    },
+    {
+     "name": "World's 100 Best Coffee Shops",
+     "url": "https://theworlds100bestcoffeeshops.com/top-100-coffee-shops-europe/",
+     "date": "2026-06-01"
+    }
+   ],
+   "cafes": [
+    {
+     "name": "Algerian Coffee Stores",
+     "match": "algerian stores",
+     "guides": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Allpress Espresso Roastery & Cafe",
+     "match": "allpress",
+     "guides": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Monmouth Coffee Company",
+     "match": "monmouth",
+     "guides": [
+      0,
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Omotesando Koffee",
+     "match": "omotesando koffee",
+     "guides": [
+      0,
+      1,
+      3,
+      4
+     ]
+    },
+    {
+     "name": "Climpson & Sons",
+     "match": "climpson sons",
+     "guides": [
+      0,
+      2,
+      3,
+      4
+     ]
+    },
+    {
+     "name": "Batch Baby",
+     "match": "batch baby",
+     "guides": [
+      0,
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Bar Italia",
+     "match": "italia",
+     "guides": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "name": "Rosslyn Coffee",
+     "match": "rosslyn",
+     "guides": [
+      0,
+      3,
+      5
+     ]
+    },
+    {
+     "name": "Prufrock Coffee",
+     "match": "prufrock",
+     "guides": [
+      1,
+      2,
+      3
+     ]
+    },
+    {
+     "name": "Ozone Coffee",
+     "match": "ozone",
+     "guides": [
+      0,
+      1
+     ]
+    },
+    {
+     "name": "Hagen",
+     "match": "hagen",
+     "guides": [
+      0,
+      3
+     ]
+    },
+    {
+     "name": "Dark Arts Roastery",
+     "match": "dark arts",
+     "guides": [
+      0,
+      2
+     ]
+    },
+    {
+     "name": "Nola",
+     "match": "nola",
+     "guides": [
+      0,
+      2
+     ]
+    },
+    {
+     "name": "Lane Eight Coffee",
+     "match": "lane eight",
+     "guides": [
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Paradox Design + Coffee",
+     "match": "paradox design",
+     "guides": [
+      1,
+      3
+     ]
+    },
+    {
+     "name": "Moonstruck Cafe",
+     "match": "moonstruck",
+     "guides": [
+      1,
+      5
+     ]
+    },
+    {
+     "name": "Crol and Co",
+     "match": "crol",
+     "guides": [
+      0,
+      4
+     ]
+    },
+    {
+     "name": "Roasting Plant",
+     "match": "plant",
+     "guides": [
+      0,
+      4
+     ]
+    }
+   ],
+   "updated": "2026-12-20"
+  }
+ ]
+}
