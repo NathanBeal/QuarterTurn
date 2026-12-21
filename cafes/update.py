@@ -19,7 +19,7 @@ Three things keep a bad day from reaching the app:
     the run fails, which is what sends the email. Look, then run --accept.
     It fails too when most of the guides cannot be read.
 
-No dependencies; runs weekly from .github/workflows/cafes.yml.
+No dependencies; runs on the 1st of each month from .github/workflows/cafes.yml.
 """
 
 import argparse

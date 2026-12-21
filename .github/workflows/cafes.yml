@@ -3,7 +3,7 @@ name: Café lists
 
 on:
   schedule:
-    - cron: "17 9 * * 1"
+    - cron: "17 9 1 * *"
   workflow_dispatch:
     inputs:
       accept:
@@ -41,7 +41,7 @@ jobs:
           git diff --quiet -- cafes && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Café lists: weekly update" -- cafes
+          git commit -m "Café lists: monthly update" -- cafes
           git push
           # The push normally rebuilds the site. Ask only if it did not: two
           # builds of one commit collide, and one is reported as failed.
