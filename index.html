@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Quarter Turn</title>
 <meta name="description" content="A coffee log for the bags you buy and the brews you make, with your grind remembered for every bean.">
+<meta name="apple-itunes-app" content="app-id=6825622585">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
@@ -64,6 +65,9 @@
     border-radius: 999px; background: var(--accent); color: var(--bg); font-weight: 600;
   }
   .badge::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--gold); }
+  a.badge { text-decoration: none; }
+  a.badge:hover { filter: brightness(1.12); }
+  a.badge:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
   .platforms { margin-top: 12px; font-size: 14px; color: var(--muted); }
 
 
@@ -101,7 +105,7 @@
   </div>
   <h1>Quarter Turn</h1>
   <p class="lede">A simpler way to log coffee and make drinks.</p>
-  <span class="badge">Coming soon to the App Store</span>
+  <a class="badge" href="https://apps.apple.com/app/id6825622585">Download on the App Store</a>
   <p class="platforms">For iPhone and iPad</p>
 </section>
 
