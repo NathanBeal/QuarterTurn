@@ -94,10 +94,11 @@
   :root[data-mode="light"] .nixie .card { background: rgba(255, 250, 242, .86); border-color: #E2CBB0; }
 
   /* Split-Flap: black flaps split across the middle, each flipping letter by
-     letter. Light, it is a daylight board: white flaps, black print. */
+     letter. Light, it is a daylight board: white flaps, black print, and a deep ochre
+     for the accent, where the yellow was hard to read on white. */
   .splitflap { --t-bg: #0E0E0E; --t-card: #161616; --t-text: #F2F0E8; --t-accent: #F5C45A; --t-on: #111; --t-line: #303030;
     --flap: #1F1F1F; --flap-top: #2A2A2A; --flap-ink: #F2F0E8; --flap-hinge: #0A0A0A; }
-  :root[data-mode="light"] .splitflap { --t-bg: #EDEBE6; --t-card: #FFFFFF; --t-text: #161616; --t-line: #D5D2CA;
+  :root[data-mode="light"] .splitflap { --t-bg: #EDEBE6; --t-card: #FFFFFF; --t-text: #161616; --t-accent: #8A5E00; --t-on: #FFFFFF; --t-line: #D5D2CA;
     --flap: #EFEDE8; --flap-top: #F8F7F3; --flap-ink: #161616; --flap-hinge: #8C897F; }
   .flaps { display: flex; gap: 3px; }
   .flap { position: relative; overflow: hidden; width: 21px; height: 32px; border-radius: 3px; background: var(--flap); color: var(--flap-ink);
